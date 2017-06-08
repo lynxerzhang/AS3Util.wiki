@@ -4,7 +4,36 @@
 
 * 在chrome中发现使用swfobject.js嵌入swf后，默认暂停，[请参考该解决方案。](https://github.com/acelan86/whatthefuck/wiki/chrome-45%E4%BB%A5%E4%B8%8A%E4%B8%8D%E8%87%AA%E5%8A%A8%E6%92%AD%E6%94%BE%22%E9%9D%9E%E5%BF%85%E8%A6%81%22flash%E7%9A%84%E4%B8%80%E7%A7%8D%E5%8F%AF%E8%83%BD%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 
-
+* as3的String.replace如果传入一个function，那需要注意该function返回匹配索引时，如果是汉字，可能会以字节数为基准进行返回（也就是一个汉字字符占用了3个普通的字符的大小）
+```actionscript3
+function replaceString(str:String, ...args):String{
+	var r:RegExp, provider:Object;
+	if(args.length == 1 && typeof(args[0]) == "object" && !(args[0] is Array)){
+		r = /\((?i:[a-z]++)\) | \{(?i:[a-z]++)\} | \[(?i:[a-z]++)\]/gx;
+		provider = args[0] as Object;
+	}
+	else{
+		r = /\(\d+\) | \{\d+\} | \[\d+\]/gx;
+		if(args[0] is Array){
+			provider = args[0] as Array;
+		}
+		else{
+			provider = args;
+		}
+	}
+	str = str.replace(r, function(match:String, ...t):String{
+		trace(t[0]); //这里注意，返回的是9，21
+		return provider[match.slice(1, match.length - 1)];
+	});
+	return str;
+}
+var str:String = "这可能{0}是一个{1}";
+var bytes:ByteArray = new ByteArray();
+bytes.writeMultiByte("这可能", "utf-8");
+bytes.position = 0;
+trace(bytes.length); //9，并不是3
+trace(replaceString(str, "就", "bug")); //这可能就是一个bug
+```
 
 
 

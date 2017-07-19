@@ -1,7 +1,7 @@
 ### Flash常见问题记录：
 
 * adobe的[SWF version列表](http://www.adobe.com/devnet/articles/flashplayer-air-feature-list.html)
-* 关于SWF version和target player的[讨论](http://blog.zengrong.net/post/1486.html)，还有[这篇](https://stackoverflow.com/questions/9537076/chart-of-swf-versions-to-flash-versions), [以及](http://blog.csdn.net/major_/article/details/7766564)
+* 关于SWF version和target player的[讨论](http://blog.zengrong.net/post/1486.html)，还有[这篇](https://stackoverflow.com/questions/9537076/chart-of-swf-versions-to-flash-versions), [以及]。(http://blog.csdn.net/major_/article/details/7766564)
 
 * 关于使用swfobject.js嵌入swf无法播放的问题，[请参考swfobject.js项目中的issue讨论。](https://github.com/swfobject/swfobject/issues/57)或者是[墨客。](https://mokiee.com/code/146)
 

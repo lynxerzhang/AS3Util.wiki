@@ -1,6 +1,6 @@
 ### Flash常见问题记录：
 
-* adobe的[AIR SDK更新方法](http://riaoo.com/?p=2454), 以及[官方推荐的方法](https://helpx.adobe.com/flash-builder/kb/overlay-air-sdk-flash-builder.html)。
+* adobe的[AIR SDK更新方法](http://riaoo.com/?p=2454), 以及[官方推荐的方法](https://helpx.adobe.com/flash-builder/kb/overlay-air-sdk-flash-builder.html)，同样可以覆盖[以前使用flex sdk的项目](https://helpx.adobe.com/x-productkb/multi/how-overlay-air-sdk-flex-sdk.html)。
 * adobe的[SWF version列表](http://www.adobe.com/devnet/articles/flashplayer-air-feature-list.html)
 * 关于SWF version和target player的[讨论](http://blog.zengrong.net/post/1486.html)，还有[这篇](https://stackoverflow.com/questions/9537076/chart-of-swf-versions-to-flash-versions), [以及](http://blog.csdn.net/major_/article/details/7766564)。
 

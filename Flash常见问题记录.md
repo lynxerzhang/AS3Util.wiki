@@ -6,7 +6,7 @@
 
 * 关于使用swfobject.js嵌入swf无法播放的问题，[请参考swfobject.js项目中的issue讨论。](https://github.com/swfobject/swfobject/issues/57)或者是[墨客。](https://mokiee.com/code/146)
 
-* 使用swfobject.js嵌入swf，发现chrome会有个小swf闪烁一下（尺寸300 * 150），这是由于swfobject会进行版本预判，动态创建一个swf的原因，可以将其隐藏起来。(在testPlayerVersion方法中，添加o.setAttribute("hidden", true);即可)
+* 使用swfobject.js嵌入swf，发现chrome会有个小swf闪烁一下（尺寸300 * 150），这是由于swfobject会进行版本预判，动态创建一个swf的原因，可以将其隐藏起来。(在testPlayerVersion方法中，添加o.setAttribute("hidden", true);即可，或者是o.style.visibility = "hidden";如果是前一个，那获取版本的方法就不会执行，后一种会执行，所以需要执行版本检测的用后一种)。
 
 * 在chrome中发现使用swfobject.js嵌入swf后，默认暂停，[请参考该解决方案。](https://github.com/acelan86/whatthefuck/wiki/chrome-45%E4%BB%A5%E4%B8%8A%E4%B8%8D%E8%87%AA%E5%8A%A8%E6%92%AD%E6%94%BE%22%E9%9D%9E%E5%BF%85%E8%A6%81%22flash%E7%9A%84%E4%B8%80%E7%A7%8D%E5%8F%AF%E8%83%BD%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 

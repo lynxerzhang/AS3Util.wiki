@@ -1,5 +1,5 @@
 ### Flash常见问题记录：
-* 压缩PNG[可以调节清晰度](http://upng.photopea.com/)
+* 压缩PNG，[可以调节清晰度](http://upng.photopea.com/)。
 * adobe的[AIR SDK更新方法](http://riaoo.com/?p=2454), 以及[官方推荐的方法](https://helpx.adobe.com/flash-builder/kb/overlay-air-sdk-flash-builder.html)，同样可以覆盖[以前使用flex sdk的项目](https://helpx.adobe.com/x-productkb/multi/how-overlay-air-sdk-flex-sdk.html)，[以及](http://blog.csdn.net/cupid0051/article/details/51996149)，但是需要注意，即使这样，inline方法仍旧无法使用，只能新建一个使用asc2.0的项目才行。另外如果要使用Adobe的查看性能的工具Scout，项目最好使用asc2.0编译的项目，因为可以查看更详细的数据，普通flex 4.6项目很多数据无法查看。
 * adobe的[SWF version列表](http://www.adobe.com/devnet/articles/flashplayer-air-feature-list.html)
 * 关于SWF version和target player的[讨论](http://blog.zengrong.net/post/1486.html)，还有[这篇](https://stackoverflow.com/questions/9537076/chart-of-swf-versions-to-flash-versions), [以及](http://blog.csdn.net/major_/article/details/7766564)。

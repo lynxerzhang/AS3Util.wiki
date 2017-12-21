@@ -42,5 +42,27 @@ trace(bytes.length); //9，并不是3
 trace(replaceString(str, "就", "bug")); //这可能就是一个bug
 ```
 
+* 如何将字符串转化为Base64码
+```actionscript3
+//如何将字符串转化为Base64码
+var hello:String = "Hey";
 
+//如下输出Ascii码值
+var n:int = hello.charCodeAt(0);
+var g:int = hello.charCodeAt(1)
+var s:int = hello.charCodeAt(2);
 
+//如下输出二进制字符串表达式(8位为一个字节)
+trace(n.toString(2)); //01001000
+trace(g.toString(2)); //01100101
+trace(s.toString(2)); //01111001
+
+//如下输出Base64数值, 2的6次方为64，所以取之前二进制的表达式，将其每六位作为一个组合
+//010010   18    S
+//000110   6     G
+//010101   21    V
+//111001   57    5
+
+//如上每个组合的二进制转换为十进制数值为18，6，21，57
+//然后对照Base64对照表，可以得出SGV5的结果
+```

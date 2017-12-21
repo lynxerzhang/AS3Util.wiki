@@ -48,9 +48,9 @@ trace(replaceString(str, "就", "bug")); //这可能就是一个bug
 var hello:String = "Hey";
 
 //如下输出Ascii码值
-var n:int = hello.charCodeAt(0);
-var g:int = hello.charCodeAt(1)
-var s:int = hello.charCodeAt(2);
+var n:int = hello.charCodeAt(0); //72 
+var g:int = hello.charCodeAt(1); //101 
+var s:int = hello.charCodeAt(2); //121
 
 //如下输出二进制字符串表达式(8位为一个字节)
 trace(n.toString(2)); //01001000
